@@ -1,8 +1,9 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UIAchievementUnlockScreen : MonoBehaviour
 {
-    [SerializeField] private Transform achievementShowParent;
+    [SerializeField] private RectTransform achievementShowParent;
     [SerializeField] private AchievementShow achievementShowPrefab;
 
     // Start is called before the first frame update
@@ -12,7 +13,7 @@ public class UIAchievementUnlockScreen : MonoBehaviour
         {
             AchievementShow achievementShow = Instantiate(achievementShowPrefab, achievementShowParent);
 
-            Debug.Log($"Just showing hat {i}");
+            // Debug.Log($"Just showing hat {i}");
             achievementShow.JustShowHat(i);
         }
 
@@ -22,5 +23,8 @@ public class UIAchievementUnlockScreen : MonoBehaviour
 
             achievementShow.SetAchievement(Achievements.AllAchievements[i]);
         }
+
+        Canvas.ForceUpdateCanvases();
+        LayoutRebuilder.ForceRebuildLayoutImmediate(achievementShowParent);
     }
 }

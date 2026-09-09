@@ -171,7 +171,6 @@ MonoBehaviour:
   achievementShowParent: {fileID: 6124572328481829277}
   achievementShowPrefab: {fileID: 8616524734646348923, guid: 623b104350e8fcb4e88047db51a04ec6,
     type: 3}
-  tooltip: {fileID: 1250825261977207736}
 --- !u!1 &3520356555576065256
 GameObject:
   m_ObjectHideFlags: 0
@@ -499,8 +498,8 @@ MonoBehaviour:
   m_Padding:
     m_Left: 0
     m_Right: 0
-    m_Top: 0
-    m_Bottom: 0
+    m_Top: 10
+    m_Bottom: 10
   m_ChildAlignment: 0
   m_StartCorner: 0
   m_StartAxis: 0
@@ -763,7 +762,7 @@ PrefabInstance:
     - target: {fileID: 5460603814129703683, guid: 99b7faf601e8f074c966b6d0c4c3a40f,
         type: 3}
       propertyPath: m_Navigation.m_Mode
-      value: 4
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 5460603814129703683, guid: 99b7faf601e8f074c966b6d0c4c3a40f,
         type: 3}

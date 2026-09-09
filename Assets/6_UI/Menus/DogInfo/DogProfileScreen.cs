@@ -37,6 +37,8 @@ public class DogProfileScreen : MonoBehaviour
 
     private void Update()
     {
+        return;
+
         nextPanelDelayTimer -= Time.deltaTime;
 
         if (nextPanelDelayTimer > 0) return;
