@@ -952,12 +952,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 515662377}
   m_CullTransparentMesh: 1
---- !u!1 &517966145 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4369513682421038043, guid: bd012d7ac865a7145bb01a7466412332,
-    type: 3}
-  m_PrefabInstance: {fileID: 678617184}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &557183943 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8009465400279559054, guid: bd012d7ac865a7145bb01a7466412332,
@@ -1683,7 +1677,6 @@ GameObject:
   m_Component:
   - component: {fileID: 685010150}
   - component: {fileID: 685010149}
-  - component: {fileID: 685010152}
   - component: {fileID: 685010151}
   m_Layer: 0
   m_Name: DogProfileScreenManager
@@ -1762,20 +1755,6 @@ MonoBehaviour:
   dogPanel: {fileID: 7964860832676793089}
   dogPanelOpenStartSelectedObject: {fileID: 8321625750372279737}
   hatPanelOpenStartSelectedObject: {fileID: 557183943}
---- !u!114 &685010152
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 685010148}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04f251c6af05a64499f8540cd0a613f3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  tooltipObject: {fileID: 517966145}
-  tooltipText: {fileID: 2060109499}
 --- !u!1001 &759893487
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5216,18 +5195,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2058614345}
   m_CullTransparentMesh: 1
---- !u!114 &2060109499 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2691887475863003808, guid: bd012d7ac865a7145bb01a7466412332,
-    type: 3}
-  m_PrefabInstance: {fileID: 678617184}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &2064636243
 GameObject:
   m_ObjectHideFlags: 0
