@@ -1,6 +1,7 @@
 ﻿using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.UI;
 
 public class AchievementShow : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, ISelectHandler, IDeselectHandler
@@ -28,6 +29,34 @@ public class AchievementShow : MonoBehaviour, IPointerEnterHandler, IPointerExit
         tooltip = FindObjectOfType<Tooltip>();
     }
 
+    internal void JustShowHat(int hatIndex)
+    {
+        Achievements.Achievement fakeAchievement;
+
+        if (hatIndex == 0)
+        {
+            fakeAchievement = new Achievements.Achievement
+            {
+                Name = "No hat",
+                Description = "This is not a hat.",
+                IsUnlocked = true,
+                hatIndex = hatIndex
+            };
+        }
+        else
+        {
+            fakeAchievement = new Achievements.Achievement
+            {
+                Name = AchievementManager.Instance.HatSprites[hatIndex].name,
+                Description = "This is a hat.",
+                IsUnlocked = true,
+                hatIndex = hatIndex
+            };
+        }
+
+        SetAchievement(fakeAchievement);
+    }
+
     internal void SetAchievement(Achievements.Achievement achievement)
     {
         SetUnlocked(achievement.IsUnlocked || AchievementManager.Instance.AllHatsUnlocked);
@@ -43,7 +72,7 @@ public class AchievementShow : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
     public void SetUnlocked(bool isUnlocked)
     {
-        Debug.Log("Setting unlocked state for achievement: " + achievement.Name + " to " + isUnlocked + ": " + showLocked.name, this);
+        // Debug.Log("Setting unlocked state for achievement: " + achievement.Name + " to " + isUnlocked + ": " + showLocked.name, this);
         showLocked.SetActive(!isUnlocked);
         showUnlocked.SetActive(isUnlocked);
 
