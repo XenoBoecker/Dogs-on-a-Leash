@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -13,6 +14,8 @@ public class LobbyDogSelector : MonoBehaviour
 
     [SerializeField] int currentSelectedDogIndex;
     public int CurrentSelectedDogIndex => currentSelectedDogIndex;
+
+    List<int> lockedAccessories = new List<int>();
     int currentSelectedAccessorieIndex;
     public int CurrentSelectedAccessorieIndex => currentSelectedAccessorieIndex;
 
@@ -27,6 +30,11 @@ public class LobbyDogSelector : MonoBehaviour
     private void Awake()
     {
         lobbyData = FindObjectOfType<LobbyData>();
+    }
+
+    private void Start()
+    {
+        lockedAccessories = AchievementManager.Instance.GetLockedHatsIndices();
     }
 
     public void SelectNextDog()
@@ -56,18 +64,39 @@ public class LobbyDogSelector : MonoBehaviour
 
     public void SelectNextAccessorie()
     {
-        currentSelectedAccessorieIndex++;
-        if (currentSelectedAccessorieIndex >= lobbyData.AvailableAccessoriesCount) currentSelectedAccessorieIndex = 0;
+        currentSelectedAccessorieIndex = GetNextUnlockedAccessorieIndex(currentSelectedAccessorieIndex);
 
         OnDataChanged?.Invoke();
     }
 
     public void SelectPreviousAccessorie()
     {
-        currentSelectedAccessorieIndex--;
-        if (currentSelectedAccessorieIndex < 0) currentSelectedAccessorieIndex = lobbyData.AvailableAccessoriesCount - 1;
+        currentSelectedAccessorieIndex = GetPreviousUnlockedAccessorieIndex(currentSelectedAccessorieIndex);
 
         OnDataChanged?.Invoke();
+    }
+
+    private int GetNextUnlockedAccessorieIndex(int currentIndex)
+    {
+        do
+        {
+            currentIndex++;
+            if (currentIndex >= AchievementManager.Instance.HatCount) currentIndex = 0;
+        }
+        while (lockedAccessories.Contains(currentIndex));
+
+        return currentIndex;
+    }
+
+    public int GetPreviousUnlockedAccessorieIndex(int currentIndex)
+    {
+        do
+        {
+            currentIndex--;
+            if (currentIndex < 0) currentIndex = AchievementManager.Instance.HatCount - 1;
+        }
+        while (lockedAccessories.Contains(currentIndex));
+        return currentIndex;
     }
 
     public void SetSelectedAccessorieIndex(int i)

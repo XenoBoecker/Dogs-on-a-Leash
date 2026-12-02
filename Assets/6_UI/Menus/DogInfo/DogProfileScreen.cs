@@ -1,4 +1,3 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -37,6 +36,8 @@ public class DogProfileScreen : MonoBehaviour
 
     private void Update()
     {
+        return;
+
         nextPanelDelayTimer -= Time.deltaTime;
 
         if (nextPanelDelayTimer > 0) return;
