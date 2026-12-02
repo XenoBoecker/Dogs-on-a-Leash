@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1281009500580004404}
   - component: {fileID: 2802375493855663075}
+  - component: {fileID: 593565855263062338}
   m_Layer: 0
   m_Name: IceBooth
   m_TagString: Untagged
@@ -31,6 +32,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 788438818414030498}
+  - {fileID: 2163177262005757318}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &2802375493855663075
@@ -54,6 +56,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.6024284, y: 1.8892058, z: 2.7330122}
   m_Center: {x: 0.73034096, y: 0.9005453, z: -0.00000023841858}
+--- !u!114 &593565855263062338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5095849007397694538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caa8e3c446635ef44a1b272eb10125c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stunTime: 1
+  scoreValue: -100
 --- !u!1001 &971547788436244809
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -147,4 +163,103 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4b35508dbed25f84181e52eced02cd74,
     type: 3}
   m_PrefabInstance: {fileID: 971547788436244809}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1841865866601513581
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1281009500580004404}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 126.740005
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 126.740005
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 126.740005
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.73
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7363634
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.6765326
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0062781293
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.005768021
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -85.053
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -11.404
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 11.363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3bc97efc93a30e7489eca96ccd0f8ead, type: 2}
+    - target: {fileID: 919132149155446097, guid: bdd9bda68557d1749b627a1f9b44b434,
+        type: 3}
+      propertyPath: m_Name
+      value: IceCreamStand_Shade
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bdd9bda68557d1749b627a1f9b44b434, type: 3}
+--- !u!4 &2163177262005757318 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bdd9bda68557d1749b627a1f9b44b434,
+    type: 3}
+  m_PrefabInstance: {fileID: 1841865866601513581}
   m_PrefabAsset: {fileID: 0}
